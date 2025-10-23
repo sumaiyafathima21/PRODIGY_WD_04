@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumaiya | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <div class="nav-wrap">
+    <nav class="nav container">
+      <div class="logo">SUMAIYA</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-left">
+        <div class="eyebrow">Web Developer / UI-UX Designer</div>
+        <h1 class="hero-title">
+          Hi, I’m <span class="name-large">Sumaiya Fathima</span>
+        </h1>
+        <div class="subtitle">Creative Designer & Developer</div>
+        <p class="tagline">
+          I craft creative, visually appealing, digital experiences that leave a lasting impact.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn primary">View My Work</a>
+          <a href="#contact" class="btn ghost">Get in Touch</a>
+        </div>
+
+        <div class="social-row">
+          <a href="#"><img src="github_733609.png" alt="GitHub" /></a>
+          <a href="#"><img src="linkedin_2585158.png" alt="LinkedIn" /></a>
+          <a href="#"><img src="instagram.png" alt="Instagram" /></a>
+          <a href="#"><img src="twitter.png" alt="X" /></a>
+          <a href="#"><img src="icons8-facebook-48.png" alt="Facebook" /></a>
+          <a href="#"><img src="telegram_2504941.png" alt="Telegram" /></a>
+          <a href="#"><img src="icons8-behance-30.png" alt="Behance" /></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="lead">
+        I'm a passionate and detail-oriented web developer dedicated to creating responsive, elegant, and user-focused designs.
+      </p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Education</h3>
+          <p>UG: BCA – Justice Basheer Ahmed Sayeed College for Women</p>
+          <p>PG: MCA – MEASI Institute of Information Technology</p>
+        </div>
+        <div class="about-card">
+          <h3>Experience</h3>
+          <p>Web Development Internship – Prodigy Infotech</p>
+          <p>UI/UX Internship – Code Core Global</p>
+        </div>
+        <div class="about-card">
+          <h3>Background</h3>
+          <p>
+            I specialize in turning creative concepts into digital reality, balancing visual design and efficient coding.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills-row">
+        <button class="skill-btn" data-skill="webdesign">Web Design</button>
+        <button class="skill-btn" data-skill="uiux">UI/UX Design</button>
+        <button class="skill-btn" data-skill="photo">Photography</button>
+        <button class="skill-btn" data-skill="video">Videography</button>
+        <button class="skill-btn" data-skill="digital">Digital Marketing</button>
+      </div>
+
+      <div class="skill-panels">
+        <div id="webdesign" class="skill-panel">
+          <h3>Web Design</h3>
+          <p>Worked on responsive web applications during my Prodigy Infotech internship.</p>
+        </div>
+        <div id="uiux" class="skill-panel">
+          <h3>UI/UX Design</h3>
+          <p>Created modern user-friendly interfaces at Code Core Global.</p>
+        </div>
+        <div id="photo" class="skill-panel">
+          <h3>Photography</h3>
+          <p>Served as college photographer for campus events.</p>
+        </div>
+        <div id="video" class="skill-panel">
+          <h3>Videography</h3>
+          <p>Produced short video edits and event highlights during college fests.</p>
+        </div>
+        <div id="digital" class="skill-panel">
+          <h3>Digital Marketing</h3>
+          <p>Freelance social media manager and Instagram content creator.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Quizzy (UG Final Year Project)</h3>
+          <p>Android application for quizzes, developed using Java and Android Studio. Implements interactive quizzes with score tracking and user authentication.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Tailzo (UI/UX Project)</h3>
+          <p>Created a beautiful and user-friendly UI for a pet buying and selling application. Focused on intuitive navigation, appealing visuals, and responsive design.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Prodigy Infotech Project</h3>
+          <p>Web development project handled during my internship at Prodigy Infotech. Built responsive web applications using HTML, CSS, and JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button class="btn primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div>© 2025 Sumaiya. All rights reserved.</div>
+    <a href="#home">Back to Top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
